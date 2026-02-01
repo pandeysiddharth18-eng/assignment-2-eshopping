@@ -1,0 +1,10 @@
+body {
+    font-family: Arial;
+}
+
+#productContainer div {
+    border: 1px solid black;
+    padding: 8px;
+    margin: 6px;
+    width: 180px;
+}
